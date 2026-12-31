@@ -1,0 +1,4 @@
+condition,slots,n,tp,fp,tn,fn,tpr,fpr
+original,40,200,193,1,199,7,0.965,0.005
+layout,40,200,193,1,199,7,0.965,0.005
+excerpt,12,200,46,0,200,154,0.23,0.0

@@ -1,0 +1,62 @@
+{
+  "model": "Qwen2.5-0.5B-Instruct-GGUF Q4_K_M",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "model_url": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
+  "runtime_version": "version: 6672 (ef07a409)\nbuilt with clang version 19.1.5 for x86_64-pc-windows-msvc",
+  "runtime_url": "https://github.com/ggml-org/llama.cpp/releases/tag/b6672",
+  "cli_sha256": "e782d568e49b50ae43fd176efd65356d3d9d4dfe72065721aa0aa89470a770b2",
+  "flags": [
+    "-n",
+    "240",
+    "-c",
+    "2048",
+    "-t",
+    "4",
+    "-tb",
+    "6",
+    "-ngl",
+    "0",
+    "-s",
+    "42",
+    "--temp",
+    "0",
+    "--no-conversation",
+    "--no-warmup",
+    "--no-escape",
+    "--no-display-prompt",
+    "--no-perf",
+    "--dry-multiplier",
+    "1.3",
+    "--dry-allowed-length",
+    "4",
+    "--repeat-penalty",
+    "1.06"
+  ],
+  "seed": 42,
+  "temperature": 0,
+  "device": "CPU",
+  "original_system": "你是校园科普栏的中文撰稿人。面向初学者，用约150字的一段话直接回答问题。解释原因并联系题中例子，不写标题，不列清单，不提及自己，不编造数据。",
+  "edited_system": "你是校刊编辑。请把下面一段中文答复改写得简洁、连贯、容易读懂。保留原文的事实、数字、因果关系和例子，不添加新信息。篇幅约120字。只输出改写后的段落，不写标题或编者说明。",
+  "scope": "固定20题均由AI辅助编写。每题本机生成一次，再把回答交给同一模型简化一次。两列均为AI文本，不根据检测分数选择文本。",
+  "preprocessing": "保留标准输出。正文仅去掉终止标记、首尾空白和末尾残缺字符，统一换行符。若解码遇到残缺字符另存标准输出字节的Base64编码。未返回正常终止标记者标为截断。字数采用正文Unicode码点数，含标点。",
+  "n": 20,
+  "paired_sha256": "e6d8dd780239947769619c36504aed9abc33a7f11ad51c1f225d5e05682d1249",
+  "summary": {
+    "original": {
+      "chars_min": 13,
+      "chars_max": 266,
+      "chars_mean": 56.95,
+      "truncated_ids": [],
+      "empty_ids": []
+    },
+    "edited": {
+      "chars_min": 14,
+      "chars_max": 231,
+      "chars_mean": 75.4,
+      "truncated_ids": [],
+      "empty_ids": []
+    }
+  },
+  "length_grammar": null,
+  "protocol": "预试验只用提示控制篇幅。首次20条原文中18条不足100字符，保留全部预试验数据。正式实验沿用同一批问题、提示、模型及种子，生成和编辑时均施加100–180个字符的单段输出语法，末尾要求中文句末标点。这个调整依据篇幅，与检测结果无关。长度约束可能造成复述或句尾生硬，不能据此推断自由生成效果。"
+}

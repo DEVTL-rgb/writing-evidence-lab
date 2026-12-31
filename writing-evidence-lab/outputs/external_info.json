@@ -1,0 +1,29 @@
+{
+  "model": "https://huggingface.co/Eslzzyl/aigc-detector-zh-onnx",
+  "revision": "e6c77fd62955fac134e76deb5396806f6d35fd30",
+  "sha256": {
+    "onnx/model_quantized.onnx": "57e5ec316f7ce764e94ba4f301cf492f3f22f22ea0cd3b385ebad847a42de40c",
+    "tokenizer.json": "e3664152464ac6604e88e0b5348cb0819f5e2b75dc0a3f976dd4ab5058441b01"
+  },
+  "original": "https://huggingface.co/yuchuantian/AIGC_detector_zhv3",
+  "architecture": "BertForSequenceClassification, dynamic INT8 ONNX",
+  "training_overlap": "未掌握完整训练集清单，不能排除与 HC3 存在交集。",
+  "meaning": "score 为 AI_Generated 类 softmax 输出，未校准，不能解释为作者身份的概率。",
+  "pred_default": "1 if score > 0.5 else 0",
+  "positive_index": 1,
+  "token_limit_including_specials": 512,
+  "truncation_side": "right",
+  "input_sha256": "4eff01d6b6c6f02e0d2ed7bf677bd6c6af78109e1f47e88d1bb143d4db421c5b",
+  "output_sha256": "e54befe4083547bc87660aa7b9b0933827eadb5a6f4a1964f6d03dfb02e951f3",
+  "rows": 1200,
+  "truncated_rows": 0,
+  "unique_model_inputs": 726,
+  "batch_size": 1,
+  "seconds_tokenization_and_inference": 66.7137,
+  "provider": "CPUExecutionProvider",
+  "threads": 4,
+  "python": "3.14.4",
+  "numpy": "2.4.4",
+  "onnxruntime": "1.32.0",
+  "tokenizers": "0.22.2"
+}

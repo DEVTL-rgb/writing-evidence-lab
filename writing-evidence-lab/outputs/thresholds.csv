@@ -1,0 +1,6 @@
+﻿model,threshold,dev_fp,dev_human
+length,224.0,5,100
+style,0.6246307806503792,5,100
+bigram,-0.11884833684455595,5,100
+bert,0.40629732161560433,5,100
+bert_default,0.5,3,100

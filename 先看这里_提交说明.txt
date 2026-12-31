@@ -1,0 +1,17 @@
+﻿题目 1　提交与开源说明
+
+交给老师的材料
+课程平台上传「题目1_文本AI检测与改写研究_提交包.zip」，附上本题仓库链接。包内已有更新后的 Word 和 PDF、代码、数据、图表、工具与参考文献。另交 PDF 时请选择「文本AI检测与改写对照实验报告_含仓库链接.pdf」。外层同名无后缀说明的 PDF 为旧版，保留供查看。
+报告中已披露 AI 辅助环节，请按课程要求核对署名信息。
+
+项目仓库　https://github.com/DEVTL-rgb/writing-evidence-lab
+链接已写入 Word 和 PDF 首页。课程 ZIP 中的两份报告已同步。
+
+上传到 GitHub
+1. 打开上面的仓库地址。在空仓库的 Quick setup 中，点击 uploading an existing file。
+2. 打开本目录里的 writing-evidence-lab 文件夹，按 Ctrl + A 选中里面的全部文件及子目录，拖入 GitHub 上传区域。只上传这个文件夹里的内容，避免公开课程 ZIP 和 HC3 问答正文。
+3. 等待传输完成。提交说明可填 Add experiment code, data analysis and report，再点 Commit changes。
+4. 回到仓库首页，确认 README.md、review.html 和 report 等文件或目录位于顶层，打开 report 里的 PDF 看看能否阅读。
+5. 在课程平台提交压缩包，附上仓库链接。若报告被修改，请同时更新各自副本。
+
+本地项目目录为 C:\Tool\Code\writing_lab
